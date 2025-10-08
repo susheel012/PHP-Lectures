@@ -1,0 +1,80 @@
+1. Meeting Summary - 29 May 2025
+<br>
+Discussed weekly project updates, pending tasks, and deadlines. Assigned roles for the next sprint.
+<br>
+<hr>
+2. Client Feedback - Fitness App
+<br>
+Received positive feedback on UI design. Client requested additional features like step counter and calorie tracker.
+<br>
+
+<hr>
+3. Design Ideas - Portfolio Website
+<br>
+Consider adding a dark mode toggle, interactive card animations, and testimonial slider section.
+<br>
+<hr>
+
+4. Team Tasks - June Week 1
+<br>
+Frontend: Homepage and Navbar  
+<br>
+Backend: API integration  
+<br>
+Testing: Unit tests for user module
+<br>
+
+<hr>
+5. Bug Report - Image Carousel
+<br>
+Carousel stops auto-sliding on screen resize. Need to reinitialize GSAP animation on window resize.
+<br>
+<hr>
+
+6. Deployment Checklist
+<br>
+✔ Code pushed to GitHub  
+<br>
+✔ Dependencies installed  
+<br>
+✔ Build generated  
+<br>
+✔ Files deployed to hosting
+<br>
+<hr>
+
+7. Database Schema - BookMepk
+<br>
+Tables: Users, Bookings, Services, Payments  
+<br>
+Relationships: One-to-Many between Users and Bookings
+<br>
+<hr>
+
+8. Intern Progress Log
+<br>
+Completed HTML/CSS tasks, learned JavaScript basics, practiced responsive design on 3 projects.
+<br>
+<hr>
+
+9. Weekly Goal Plan
+<br>
+- Complete 2 Laravel modules  
+<br>
+- Record 1 mini project demo  
+<br>
+- Start new blog post on full-stack development
+<br>
+<hr>
+
+10. Research Notes - Fake News Detection
+<br>
+Models tested: Naive Bayes, SVM, Random Forest  
+Highest accuracy achieved with SVM at 93.5%
+<br>
+
+<hr>Hello Susheel!
+Welcome to PHP file writing.Hello Susheel!
+Welcome to PHP file writing.Hello Susheel!
+Welcome to PHP file writing.Hello Susheel!
+Welcome to PHP file writing.
