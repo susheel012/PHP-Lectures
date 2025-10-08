@@ -17,6 +17,7 @@
 // echo $a;
 // 🔍 What it does:
 // Opens notes.txt
+// hello
 
 // Prints its content to the screen
 
